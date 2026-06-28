@@ -1,5 +1,5 @@
 // vite.config.js
-// Vite is the build tool for our React app.
+// Vite is the build tool for our React app. 
 // The proxy here forwards /api/* calls to Express during development so we
 // avoid CORS issues and don't need to hardcode the backend URL in fetch calls.
 
